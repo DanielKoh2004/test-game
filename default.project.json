@@ -1,0 +1,36 @@
+{
+  "name": "CombatGame",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "RemoteEvents": {
+        "$path": "src/shared/RemoteEvents",
+        "$className": "Folder"
+      },
+      "Modules": {
+        "$path": "src/shared/Modules",
+        "$className": "Folder"
+      },
+      "VFX": {
+        "$path": "src/shared/VFX",
+        "$className": "Folder"
+      },
+      "SFX": {
+        "$path": "src/shared/SFX",
+        "$className": "Folder"
+      }
+    },
+    "ServerScriptService": {
+      "$path": "src/server/ServerScriptService",
+      "$className": "ServerScriptService"
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$path": "src/client/StarterPlayer/StarterPlayerScripts",
+        "$className": "StarterPlayerScripts"
+      }
+    }
+  }
+}
